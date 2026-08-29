@@ -1,0 +1,41 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+.venv/
+env/
+.env
+.env.*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Local agent/session data
+.claude/
+
+# Large artefacts — regenerate with the scripts, or fetch from HuggingFace
+/data/*
+!/data/*.py
+!/data/__init__.py
+/data_raw/
+/sae_checkpoints/
+# root-level fine-tuned checkpoints only, never probesae/models/
+/models/
+/results/
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+/logs/
+*.log
+*.err
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb

@@ -1,0 +1,23 @@
+# Core ML
+torch>=2.1.0                 # install with CUDA support: see https://pytorch.org/get-started/locally/
+numpy>=2.0.0
+pandas>=2.0.0
+scikit-learn>=1.5.0
+transformers>=4.40.0
+datasets>=2.18.0
+
+# SAE tooling
+sae-lens>=5.0.0              # SAE loading, ActivationsStore, JumpReLUSAE
+sae-bench>=0.5.0             # SAEBench evaluation (CE-loss, KL, L0, MSE)
+transformer-lens>=2.0.0      # HookedTransformer for SAEBench model loading
+
+# HuggingFace ecosystem
+huggingface-hub>=0.22.0
+
+# AutoInterp
+openai>=1.20.0               # Azure OpenAI client (explanation generation)
+sentence-transformers>=3.0.0 # Embedding scoring
+
+# Utilities
+tqdm>=4.65.0
+python-dotenv>=1.0.0
